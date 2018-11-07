@@ -2,8 +2,8 @@
 
 
 
-#TODOシステムの改造版、名前は適当です。TNSystemsに特に意味はないです。
-#システム構成環境はC#、MVC.NET、EntityFramework
+TODOシステムの改造版、名前は適当です。TNSystemsに特に意味はないです。
+本システムはC#、MVC.NET、EntityFrameworkを使用しています。
 
 ## **2018年11月時点での機能（絶賛更新中）**
 【管理者権限】
