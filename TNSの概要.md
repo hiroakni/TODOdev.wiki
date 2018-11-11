@@ -5,6 +5,26 @@
 TODOシステムの改造版、名前は適当です。TNSystemsに特に意味はないです。
 本システムはC#、MVC.NET、EntityFrameworkを使用しています。
 
+### ユーザ情報
+
+【管理者】
+
+秘密です
+
+【一般】
+
+* ID：user
+* PASS：pass
+
+## Microsoft Azure App Serviceにて公開中
+
+※料金かかるので止めていることが多いです
+
+【URL】
+
+https://todoapplogin.azurewebsites.net
+
+
 ## **2018年11月時点での機能（絶賛更新中）**
 【管理者権限】
 
