@@ -8,10 +8,13 @@ TODOシステムの改造版、名前は適当です。TNSystemsに特に意味�
 ### ユーザ情報
 
 【管理者】
+nishida
 
-秘密です
+* ID：nishida
+* PASS：秘密です
 
 【一般】
+user1
 
 * ID：user
 * PASS：pass
